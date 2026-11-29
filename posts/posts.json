@@ -488,5 +488,12 @@
     "date": "2026-11-28",
     "summary": "object-fit: cover/contain과 object-position으로 비율이 제각각인 이미지를 고정 크기 박스에 CSS만으로 깔끔하게 채우는 방법입니다.",
     "file": "2026-11-28-css-object-fit.md"
+  },
+  {
+    "slug": "object-groupby",
+    "title": "Object.groupBy()로 reduce 없이 배열 그룹화하기",
+    "date": "2026-11-29",
+    "summary": "ES2024에 추가된 Object.groupBy()와 Map.groupBy()로 reduce 보일러플레이트 없이 배열을 조건에 따라 그룹화하는 방법입니다.",
+    "file": "2026-11-29-object-groupby.md"
   }
 ]
