@@ -502,5 +502,12 @@
     "date": "2026-11-30",
     "summary": "@scope와 :scope, to 절로 선택자가 적용되는 범위를 특정 조상 요소 안으로 한정해, BEM 네이밍 없이도 전역 스타일 충돌을 막는 방법입니다.",
     "file": "2026-11-30-css-at-scope.md"
+  },
+  {
+    "slug": "eyedropper-api",
+    "title": "EyeDropper API로 화면에서 바로 색상 추출하기",
+    "date": "2026-12-01",
+    "summary": "캔버스로 픽셀을 읽는 번거로운 방법 없이, EyeDropper API로 페이지는 물론 화면 어디서든 클릭 한 번으로 색상 값을 가져오는 방법입니다.",
+    "file": "2026-12-01-eyedropper-api.md"
   }
 ]
