@@ -509,5 +509,12 @@
     "date": "2026-12-01",
     "summary": "캔버스로 픽셀을 읽는 번거로운 방법 없이, EyeDropper API로 페이지는 물론 화면 어디서든 클릭 한 번으로 색상 값을 가져오는 방법입니다.",
     "file": "2026-12-01-eyedropper-api.md"
+  },
+  {
+    "slug": "css-line-clamp",
+    "title": "CSS line-clamp으로 여러 줄 텍스트 말줄임표 처리하기",
+    "date": "2026-12-02",
+    "summary": "-webkit-line-clamp과 표준 line-clamp 속성으로 카드 미리보기 텍스트를 원하는 줄 수에서 자동으로 잘라 말줄임표로 보여주는 방법입니다.",
+    "file": "2026-12-02-css-line-clamp.md"
   }
 ]
