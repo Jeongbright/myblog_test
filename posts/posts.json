@@ -516,5 +516,12 @@
     "date": "2026-12-02",
     "summary": "-webkit-line-clamp과 표준 line-clamp 속성으로 카드 미리보기 텍스트를 원하는 줄 수에서 자동으로 잘라 말줄임표로 보여주는 방법입니다.",
     "file": "2026-12-02-css-line-clamp.md"
+  },
+  {
+    "slug": "inputmode-enterkeyhint",
+    "title": "inputmode와 enterkeyhint로 모바일 키보드 최적화하기",
+    "date": "2026-12-03",
+    "summary": "inputmode와 enterkeyhint 속성으로 HTML만 수정해 모바일 가상 키보드의 자판 종류와 엔터 키 라벨을 입력 목적에 맞게 바꾸는 방법입니다.",
+    "file": "2026-12-03-inputmode-enterkeyhint.md"
   }
 ]
