@@ -523,5 +523,12 @@
     "date": "2026-12-03",
     "summary": "inputmode와 enterkeyhint 속성으로 HTML만 수정해 모바일 가상 키보드의 자판 종류와 엔터 키 라벨을 입력 목적에 맞게 바꾸는 방법입니다.",
     "file": "2026-12-03-inputmode-enterkeyhint.md"
+  },
+  {
+    "slug": "css-will-change",
+    "title": "CSS will-change로 애니메이션 성능 미리 챙기기",
+    "date": "2026-12-04",
+    "summary": "will-change 속성으로 애니메이션이 시작되기 전에 브라우저가 레이어를 미리 준비하게 해 버벅임을 줄이고, 남용하면 생기는 메모리 부담을 피하는 사용 범위를 정리합니다.",
+    "file": "2026-12-04-css-will-change.md"
   }
 ]
