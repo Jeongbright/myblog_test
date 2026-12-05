@@ -530,5 +530,12 @@
     "date": "2026-12-04",
     "summary": "will-change 속성으로 애니메이션이 시작되기 전에 브라우저가 레이어를 미리 준비하게 해 버벅임을 줄이고, 남용하면 생기는 메모리 부담을 피하는 사용 범위를 정리합니다.",
     "file": "2026-12-04-css-will-change.md"
+  },
+  {
+    "slug": "intl-segmenter",
+    "title": "Intl.Segmenter로 글자 수 세기와 줄바꿈 제대로 처리하기",
+    "date": "2026-12-05",
+    "summary": "이모지나 결합 문자가 있어도 글자 수를 정확히 세고 안전하게 자를 수 있도록, 로캘 기반으로 텍스트를 글자·단어 단위로 나눠주는 Intl.Segmenter 사용법입니다.",
+    "file": "2026-12-05-intl-segmenter.md"
   }
 ]
