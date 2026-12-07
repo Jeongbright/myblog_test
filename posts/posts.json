@@ -544,5 +544,12 @@
     "date": "2026-12-06",
     "summary": "배경 투명도만으로는 안 되는 유리 질감 블러 효과를, backdrop-filter로 구현하는 방법과 Safari 접두사·성능·폴백 처리 시 주의할 점을 정리합니다.",
     "file": "2026-12-06-css-backdrop-filter.md"
+  },
+  {
+    "slug": "visual-viewport-api",
+    "title": "VisualViewport API로 모바일 키보드가 뜰 때 레이아웃 깨짐 막기",
+    "date": "2026-12-07",
+    "summary": "가상 키보드가 올라올 때 window.innerHeight는 그대로지만 실제 보이는 영역만 줄어드는 문제를, visualViewport의 resize 이벤트로 감지해 고정 요소 위치를 보정하는 방법입니다.",
+    "file": "2026-12-07-visual-viewport-api.md"
   }
 ]
