@@ -551,5 +551,12 @@
     "date": "2026-12-07",
     "summary": "가상 키보드가 올라올 때 window.innerHeight는 그대로지만 실제 보이는 영역만 줄어드는 문제를, visualViewport의 resize 이벤트로 감지해 고정 요소 위치를 보정하는 방법입니다.",
     "file": "2026-12-07-visual-viewport-api.md"
+  },
+  {
+    "slug": "match-media-api",
+    "title": "matchMedia API로 자바스크립트에서 반응형 분기 처리하기",
+    "date": "2026-12-08",
+    "summary": "resize 이벤트에서 innerWidth를 매번 확인하는 대신, window.matchMedia()와 change 이벤트로 미디어 쿼리 조건이 바뀔 때만 자바스크립트 로직을 분기하는 방법입니다.",
+    "file": "2026-12-08-match-media-api.md"
   }
 ]
