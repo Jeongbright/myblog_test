@@ -565,5 +565,12 @@
     "date": "2026-12-09",
     "summary": "navigator.locks로 토큰 갱신 같은 작업을 탭 간에 동기화해, 폴링 없이 중복 요청과 경쟁 상태를 막는 방법입니다.",
     "file": "2026-12-09-web-locks-api.md"
+  },
+  {
+    "slug": "aria-live-regions",
+    "title": "aria-live로 동적으로 바뀌는 콘텐츠를 스크린 리더에 알리기",
+    "date": "2026-12-10",
+    "summary": "포커스 이동 없이 DOM 내용이 바뀌는 상황에서, aria-live 속성으로 스크린 리더 사용자에게 변경 사항을 자동으로 알리는 방법을 정리합니다.",
+    "file": "2026-12-10-aria-live-regions.md"
   }
 ]
