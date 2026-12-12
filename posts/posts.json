@@ -579,5 +579,12 @@
     "date": "2026-12-11",
     "summary": "display나 visibility가 바뀌는 순간에는 적용되지 않던 트랜지션을, @starting-style과 transition-behavior: allow-discrete로 등장 애니메이션까지 CSS만으로 처리하는 방법입니다.",
     "file": "2026-12-11-css-starting-style.md"
+  },
+  {
+    "slug": "abortsignal-timeout",
+    "title": "AbortSignal.timeout()으로 fetch 타임아웃 간단하게 처리하기",
+    "date": "2026-12-12",
+    "summary": "AbortController와 setTimeout을 직접 조합하던 fetch 타임아웃 처리를 AbortSignal.timeout()으로 줄이고, AbortSignal.any()로 사용자 취소와 타임아웃을 함께 다루는 방법입니다.",
+    "file": "2026-12-12-abortsignal-timeout.md"
   }
 ]
