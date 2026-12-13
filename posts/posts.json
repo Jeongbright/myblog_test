@@ -586,5 +586,12 @@
     "date": "2026-12-12",
     "summary": "AbortController와 setTimeout을 직접 조합하던 fetch 타임아웃 처리를 AbortSignal.timeout()으로 줄이고, AbortSignal.any()로 사용자 취소와 타임아웃을 함께 다루는 방법입니다.",
     "file": "2026-12-12-abortsignal-timeout.md"
+  },
+  {
+    "slug": "css-scroll-margin-top",
+    "title": "CSS scroll-margin-top으로 고정 헤더가 앵커 링크 가리는 문제 해결하기",
+    "date": "2026-12-13",
+    "summary": "position: sticky나 fixed로 고정한 헤더가 앵커 이동 시 목표 요소를 가리는 문제를, 빈 div나 음수 마진 트릭 없이 scroll-margin-top 속성만으로 해결하는 방법입니다.",
+    "file": "2026-12-13-css-scroll-margin-top.md"
   }
 ]
