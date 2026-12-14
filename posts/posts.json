@@ -593,5 +593,12 @@
     "date": "2026-12-13",
     "summary": "position: sticky나 fixed로 고정한 헤더가 앵커 이동 시 목표 요소를 가리는 문제를, 빈 div나 음수 마진 트릭 없이 scroll-margin-top 속성만으로 해결하는 방법입니다.",
     "file": "2026-12-13-css-scroll-margin-top.md"
+  },
+  {
+    "slug": "intl-listformat",
+    "title": "Intl.ListFormat으로 배열을 자연스러운 문장으로 이어붙이기",
+    "date": "2026-12-14",
+    "summary": "join(', ')로 기계적으로 나열하던 배열을, Intl.ListFormat으로 로케일에 맞는 자연스러운 접속사가 붙은 문장으로 바꾸는 방법입니다.",
+    "file": "2026-12-14-intl-listformat.md"
   }
 ]
