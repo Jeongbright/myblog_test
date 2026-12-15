@@ -600,5 +600,12 @@
     "date": "2026-12-14",
     "summary": "join(', ')로 기계적으로 나열하던 배열을, Intl.ListFormat으로 로케일에 맞는 자연스러운 접속사가 붙은 문장으로 바꾸는 방법입니다.",
     "file": "2026-12-14-intl-listformat.md"
+  },
+  {
+    "slug": "css-font-display",
+    "title": "CSS font-display로 웹폰트 로딩 중 텍스트 깜빡임(FOIT) 막기",
+    "date": "2026-12-15",
+    "summary": "웹폰트 로딩 전까지 텍스트가 보이지 않는 FOIT 문제를 font-display 속성의 swap, fallback, optional 값으로 제어하는 방법입니다.",
+    "file": "2026-12-15-css-font-display.md"
   }
 ]
