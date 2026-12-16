@@ -607,5 +607,12 @@
     "date": "2026-12-15",
     "summary": "웹폰트 로딩 전까지 텍스트가 보이지 않는 FOIT 문제를 font-display 속성의 swap, fallback, optional 값으로 제어하는 방법입니다.",
     "file": "2026-12-15-css-font-display.md"
+  },
+  {
+    "slug": "form-requestsubmit",
+    "title": "HTMLFormElement.requestSubmit()으로 유효성 검사까지 통과하는 폼 제출하기",
+    "date": "2026-12-16",
+    "summary": "form.submit()과 달리 유효성 검사와 submit 이벤트를 그대로 실행하는 requestSubmit() 메서드와, 특정 버튼을 기준으로 제출하는 방법을 다룹니다.",
+    "file": "2026-12-16-form-requestsubmit.md"
   }
 ]
