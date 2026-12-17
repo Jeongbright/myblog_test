@@ -614,5 +614,12 @@
     "date": "2026-12-16",
     "summary": "form.submit()과 달리 유효성 검사와 submit 이벤트를 그대로 실행하는 requestSubmit() 메서드와, 특정 버튼을 기준으로 제출하는 방법을 다룹니다.",
     "file": "2026-12-16-form-requestsubmit.md"
+  },
+  {
+    "slug": "css-grid-template-areas",
+    "title": "CSS grid-template-areas로 레이아웃 영역에 이름 붙여 관리하기",
+    "date": "2026-12-17",
+    "summary": "숫자 좌표 대신 이름으로 그리드 셀을 선언하는 grid-template-areas로 레이아웃 가독성을 높이고, 미디어 쿼리에서 영역 이름만 재배치해 반응형을 간단히 처리하는 방법입니다.",
+    "file": "2026-12-17-css-grid-template-areas.md"
   }
 ]
