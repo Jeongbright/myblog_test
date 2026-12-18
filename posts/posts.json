@@ -621,5 +621,12 @@
     "date": "2026-12-17",
     "summary": "숫자 좌표 대신 이름으로 그리드 셀을 선언하는 grid-template-areas로 레이아웃 가독성을 높이고, 미디어 쿼리에서 영역 이름만 재배치해 반응형을 간단히 처리하는 방법입니다.",
     "file": "2026-12-17-css-grid-template-areas.md"
+  },
+  {
+    "slug": "css-scrollbar-color",
+    "title": "CSS scrollbar-color로 스크롤바 색상을 네이티브하게 커스터마이징하기",
+    "date": "2026-12-18",
+    "summary": "벤더 프리픽스 의사 엘리먼트 없이 표준 scrollbar-color 속성만으로 스크롤바 엄지와 트랙 색상을 지정하고, CSS 변수와 결합해 다크 모드에 대응하는 방법입니다.",
+    "file": "2026-12-18-css-scrollbar-color.md"
   }
 ]
