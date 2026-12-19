@@ -628,5 +628,12 @@
     "date": "2026-12-18",
     "summary": "벤더 프리픽스 의사 엘리먼트 없이 표준 scrollbar-color 속성만으로 스크롤바 엄지와 트랙 색상을 지정하고, CSS 변수와 결합해 다크 모드에 대응하는 방법입니다.",
     "file": "2026-12-18-css-scrollbar-color.md"
+  },
+  {
+    "slug": "css-color-scheme",
+    "title": "CSS color-scheme 속성으로 네이티브 폼 컨트롤 다크 모드 대응하기",
+    "date": "2026-12-19",
+    "summary": "체크박스, select, 스크롤바 같은 브라우저 네이티브 UI를 color-scheme 속성 하나로 라이트/다크 테마에 맞춰 자동으로 바꾸는 방법입니다.",
+    "file": "2026-12-19-css-color-scheme.md"
   }
 ]
