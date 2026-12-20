@@ -635,5 +635,12 @@
     "date": "2026-12-19",
     "summary": "체크박스, select, 스크롤바 같은 브라우저 네이티브 UI를 color-scheme 속성 하나로 라이트/다크 테마에 맞춰 자동으로 바꾸는 방법입니다.",
     "file": "2026-12-19-css-color-scheme.md"
+  },
+  {
+    "slug": "crypto-random-uuid",
+    "title": "crypto.randomUUID()로 외부 라이브러리 없이 고유 ID 생성하기",
+    "date": "2026-12-20",
+    "summary": "uuid 패키지를 설치하지 않고도 브라우저와 Node.js에 내장된 crypto.randomUUID()로 바로 버전 4 UUID를 생성하는 방법과 보안 컨텍스트 제약을 정리합니다.",
+    "file": "2026-12-20-crypto-random-uuid.md"
   }
 ]
