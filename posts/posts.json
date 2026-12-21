@@ -642,5 +642,12 @@
     "date": "2026-12-20",
     "summary": "uuid 패키지를 설치하지 않고도 브라우저와 Node.js에 내장된 crypto.randomUUID()로 바로 버전 4 UUID를 생성하는 방법과 보안 컨텍스트 제약을 정리합니다.",
     "file": "2026-12-20-crypto-random-uuid.md"
+  },
+  {
+    "slug": "compression-streams-api",
+    "title": "CompressionStream으로 외부 라이브러리 없이 텍스트 압축하기",
+    "date": "2026-12-21",
+    "summary": "pako 같은 패키지 없이 브라우저 내장 CompressionStream/DecompressionStream으로 gzip 압축·해제를 수행해 localStorage 저장이나 네트워크 전송 용량을 줄이는 방법입니다.",
+    "file": "2026-12-21-compression-streams-api.md"
   }
 ]
