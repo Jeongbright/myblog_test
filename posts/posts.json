@@ -649,5 +649,12 @@
     "date": "2026-12-21",
     "summary": "pako 같은 패키지 없이 브라우저 내장 CompressionStream/DecompressionStream으로 gzip 압축·해제를 수행해 localStorage 저장이나 네트워크 전송 용량을 줄이는 방법입니다.",
     "file": "2026-12-21-compression-streams-api.md"
+  },
+  {
+    "slug": "pointer-events-unified-input",
+    "title": "Pointer Events로 마우스·터치·펜 입력 한 번에 처리하기",
+    "date": "2026-12-22",
+    "summary": "mousedown/touchstart를 따로 다루는 대신 PointerEvent 하나로 입력 수단을 통합하고, setPointerCapture로 빠른 드래그 중 포인터를 놓치지 않는 방법을 다룹니다.",
+    "file": "2026-12-22-pointer-events-unified-input.md"
   }
 ]
