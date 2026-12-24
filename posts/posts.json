@@ -663,5 +663,12 @@
     "date": "2026-12-23",
     "summary": "anchor-name과 anchor() 함수로 getBoundingClientRect 계산 없이 툴팁·드롭다운을 기준 요소에 맞춰 배치하고, position-try-fallbacks로 화면 밖으로 넘치는 상황도 자동 처리하는 방법입니다.",
     "file": "2026-12-23-css-anchor-positioning.md"
+  },
+  {
+    "slug": "import-maps",
+    "title": "Import Maps로 번들러 없이 모듈 이름으로 CDN 라이브러리 불러오기",
+    "date": "2026-12-24",
+    "summary": "<script type=\"importmap\">으로 CDN URL을 모듈 이름에 매핑해, 번들러 없이도 import 문에서 바로 라이브러리 이름을 쓰는 방법입니다.",
+    "file": "2026-12-24-import-maps.md"
   }
 ]
