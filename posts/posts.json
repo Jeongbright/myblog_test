@@ -670,5 +670,12 @@
     "date": "2026-12-24",
     "summary": "<script type=\"importmap\">으로 CDN URL을 모듈 이름에 매핑해, 번들러 없이도 import 문에서 바로 라이브러리 이름을 쓰는 방법입니다.",
     "file": "2026-12-24-import-maps.md"
+  },
+  {
+    "slug": "intl-datetimeformat",
+    "title": "Intl.DateTimeFormat으로 날짜 라이브러리 없이 날짜·시간 포맷팅하기",
+    "date": "2026-12-25",
+    "summary": "moment.js나 dayjs 없이도 Intl.DateTimeFormat의 dateStyle/timeStyle 옵션으로 지역화된 날짜를 포맷하고, formatRange로 기간을 한 번에 표시하는 방법입니다.",
+    "file": "2026-12-25-intl-datetimeformat.md"
   }
 ]
