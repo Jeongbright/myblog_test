@@ -691,5 +691,12 @@
     "date": "2026-12-27",
     "summary": "서버 업로드 전에 FileReader의 readAsDataURL()로 선택한 이미지를 바로 미리보기하고, URL.createObjectURL과의 차이를 정리합니다.",
     "file": "2026-12-27-filereader-image-preview.md"
+  },
+  {
+    "slug": "permissions-api-query",
+    "title": "Permissions API로 권한 상태 미리 확인하기",
+    "date": "2026-12-28",
+    "summary": "navigator.permissions.query()로 카메라·위치·알림 권한 요청 전에 현재 상태(granted/denied/prompt)를 먼저 확인해 UX를 분기하는 방법과 브라우저 지원 범위를 정리합니다.",
+    "file": "2026-12-28-permissions-api-query.md"
   }
 ]
