@@ -698,5 +698,12 @@
     "date": "2026-12-28",
     "summary": "navigator.permissions.query()로 카메라·위치·알림 권한 요청 전에 현재 상태(granted/denied/prompt)를 먼저 확인해 UX를 분기하는 방법과 브라우저 지원 범위를 정리합니다.",
     "file": "2026-12-28-permissions-api-query.md"
+  },
+  {
+    "slug": "css-placeholder-shown-floating-label",
+    "title": "CSS :placeholder-shown으로 자바스크립트 없이 플로팅 레이블 만들기",
+    "date": "2026-12-29",
+    "summary": "포커스나 입력값을 JS로 감지하지 않고도, :placeholder-shown 의사 클래스와 형제 선택자만으로 플로팅 레이블 UI를 구현하는 방법입니다.",
+    "file": "2026-12-29-css-placeholder-shown-floating-label.md"
   }
 ]
