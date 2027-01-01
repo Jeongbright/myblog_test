@@ -719,5 +719,12 @@
     "date": "2026-12-31",
     "summary": "field-sizing: content 속성으로 JS의 scrollHeight 계산 없이 입력 내용에 맞춰 textarea 높이가 자동으로 늘어나고 줄어들게 만드는 방법입니다.",
     "file": "2026-12-31-css-field-sizing-content.md"
+  },
+  {
+    "slug": "promise-allsettled-partial-failures",
+    "title": "Promise.allSettled()로 여러 비동기 요청 중 일부 실패해도 나머지 결과 받기",
+    "date": "2027-01-01",
+    "summary": "Promise.all()과 달리 하나가 실패해도 전체가 reject되지 않고, 성공·실패 결과를 모두 받아 부분 데이터를 처리할 수 있는 방법입니다.",
+    "file": "2027-01-01-promise-allsettled-partial-failures.md"
   }
 ]
