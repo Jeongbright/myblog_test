@@ -726,5 +726,12 @@
     "date": "2027-01-01",
     "summary": "Promise.all()과 달리 하나가 실패해도 전체가 reject되지 않고, 성공·실패 결과를 모두 받아 부분 데이터를 처리할 수 있는 방법입니다.",
     "file": "2027-01-01-promise-allsettled-partial-failures.md"
+  },
+  {
+    "slug": "css-selection-pseudo-element",
+    "title": "::selection 가상 요소로 텍스트 드래그 선택 영역 스타일링하기",
+    "date": "2027-01-02",
+    "summary": "::selection 가상 요소로 드래그한 텍스트의 배경색과 글자색을 브랜드 톤에 맞게 바꾸는 방법과 적용 가능한 속성, 주의할 점을 정리했습니다.",
+    "file": "2027-01-02-css-selection-pseudo-element.md"
   }
 ]
